@@ -147,6 +147,14 @@ function render(){
  ['woman','man'].forEach(p=>document.getElementById('p-'+p).classList.toggle('on',p==person));
  ['compare','before','after'].forEach(m=>document.getElementById('m-'+m).classList.toggle('on',m==mode));
  document.getElementById('langbtn').textContent=lang=='pt'?'EN':'PT';
+ document.getElementById('m-compare').textContent=lang=='pt'?'Comparar':'Compare';
+ document.getElementById('m-before').textContent=lang=='pt'?'Antes':'Before';
+ document.getElementById('m-after').textContent=lang=='pt'?'Depois':'After';
+ document.getElementById('scoreBadLabel').textContent=lang=='pt'?'Antes · leitura do recrutador':'Before · recruiter read';
+ document.getElementById('scoreGoodLabel').textContent=lang=='pt'?'Depois · leitura do recrutador':'After · recruiter read';
+ document.getElementById('scoreBad').textContent=lang=='pt'?'Difícil de escanear, sem resultados, dados que não deviam estar ali.':'Hard to scan, no results, data that should not be there.';
+ document.getElementById('scoreGood').textContent=lang=='pt'?'1 página, vaga clara, números e palavras-chave.':'1 page, clear target role, numbers and keywords.';
+ document.title=lang=='pt'?'Currículo Ideal — Antes e Depois | TAVS Services':'Ideal CV — Before & After | TAVS Services';
  if(lang=='en'){title.innerHTML='Same experience.<br><em>A CV that is easier to hire.</em>';subtitle.textContent='Item by item: what was wrong in a common Brazilian CV — and exactly how we fixed it. Two fictional people, real problems.';fictional.textContent='⚠ 100% fictional people and data — example';annTitle.textContent='What was wrong — and how we fixed it';tableTitle.textContent='Before → After, in detail';ctaTitle.textContent='Want your CV like this?';ctaText.innerHTML='Ideal CV from <b>R$50 via Pix</b> (Brazil), starting after payment is confirmed. DM me the job you want.';printbtn.textContent='Print the good one';scoreNote.textContent='Illustrative readability score — not an ATS score or interview guarantee.'}
  else{title.innerHTML='Mesma experiência.<br><em>Currículo mais fácil de contratar.</em>';subtitle.textContent='Veja, item por item, o que estava errado num currículo comum — e exatamente como corrigimos. Duas pessoas fictícias, problemas reais.';fictional.textContent='⚠ Pessoas e dados 100% fictícios — exemplo';annTitle.textContent='O que estava errado — e como corrigimos';tableTitle.textContent='Antes → Depois, em detalhe';ctaTitle.textContent='Quer o seu currículo assim?';ctaText.innerHTML='Currículo ideal a partir de <b>R$50 no Pix</b>, começando após a confirmação do pagamento. Me chama com a vaga que você quer.';printbtn.textContent='Imprimir o bom';scoreNote.textContent='Pontuação ilustrativa da experiência de leitura — não é nota de ATS nem garantia de entrevista.'}
 }
