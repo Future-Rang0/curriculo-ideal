@@ -33,7 +33,7 @@ th,td{border:1px solid #e0cfb2;padding:11px;text-align:left;vertical-align:top}t
 @media(max-width:820px){.grid{grid-template-columns:1fr}.score{grid-template-columns:1fr 1fr}.cv{padding:24px 19px}table{font-size:12.5px}th,td{padding:8px}}
 @media print{header,.controls,.annotations,.cta,.score{display:none}.grid{display:block}.bad{display:none}.cv{box-shadow:none}}
 </style></head><body>
-<header><div class="wrap"><div class="eyebrow">TAVS Services · Exemplo prático</div>
+<header><div class="wrap"><div class="eyebrow" id="eyebrow">TAVS Services · Exemplo prático</div>
 <h1 id="title">Mesma experiência.<br><em>Currículo mais fácil de contratar.</em></h1>
 <p class="sub" id="subtitle">Veja, item por item, o que estava errado num currículo comum — e exatamente como corrigimos. Duas pessoas fictícias, problemas reais.</p>
 <span class="badge" id="fictional">⚠ Pessoas e dados 100% fictícios — exemplo</span></div></header>
@@ -81,13 +81,29 @@ good:`<h2>Mariana Costa Almeida</h2><p class="role">Analista de Atendimento ao C
 <h3>Experiência</h3><p><b>Analista de Atendimento — XYZ Comércio</b> · 2021–atual</p><ul>
 <li>Reduzi o tempo médio de primeira resposta de 38 para 12 min reorganizando filas e respostas-modelo no Zendesk.</li>
 <li>Elevei o CSAT de 89% para 96% em 6 meses; resolvo 92% dos casos sem escalar.</li>
-<li>Criei 25 macros de FAQ que cortaram chamados repetidos em 30%.</li></ul>
+<li>Criei 25 respostas-modelo para perguntas frequentes que cortaram chamados repetidos em 30%.</li></ul>
 <p><b>Atendente / Caixa — Loja ABC</b> · 2018–2021</p><ul><li>Atendia 60+ clientes/dia e fechava caixa sem divergências em 98% dos dias.</li></ul>
-<h3>Habilidades</h3><p>Zendesk · CRM · Excel (tabelas dinâmicas, PROCV) · atendimento omnichannel · retenção · inglês intermediário (leitura e chat)</p>
+<h3>Habilidades</h3><p>Zendesk · CRM · Excel (tabelas dinâmicas, PROCV) · atendimento multicanal · retenção · inglês intermediário (leitura e chat)</p>
 <h3>Formação e cursos</h3><p>Excel intermediário (2023) · Atendimento ao cliente (2019) · Ensino médio completo</p>`},
 en:{role:'Customer Support Analyst',city:'Campinas, Brazil',
-bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>MARIANA COSTA ALMEIDA</h2><p>Brazilian, single, 29 <span class="callout">2</span><br>CPF/RG and full home address (fictional examples)<br>marianinha.linda2015@example.com <span class="callout">3</span></p><h3>Objective <span class="callout">4</span></h3><p>Seeking an opportunity to grow professionally and contribute to a dynamic, proactive team… (generic text)</p><h3>Experience</h3><p><b>XYZ Commerce</b> — 2021–present<br>Responsible for customer service, e-mails, phone, solving problems and other tasks as needed. <span class="callout">5</span></p><h3>Skills <span class="callout">6</span></h3><p>Excel <span class="dots">●●●○○</span> · Communication <span class="dots">●●●●●</span></p><h3>Courses <span class="callout">7</span></h3><p>Basic computing (2012) · Typing (2011) · Customer service (2019)</p>`,
-good:`<h2>Mariana Costa Almeida</h2><p class="role">Customer Support Analyst</p><p>Campinas, Brazil · mariana.costa.almeida@example.com · linkedin.com/in/mariana-costa-exemplo</p><h3>Summary</h3><p>Support analyst with 7 years in retail/e-commerce, ~80 customers/day, 96% CSAT, 12-min first response.</p><h3>Experience</h3><p><b>Support Analyst — XYZ Commerce</b> · 2021–present</p><ul><li>Cut first response 38→12 min with Zendesk queues/macros.</li><li>Raised CSAT 89%→96%; resolve 92% without escalation.</li><li>Built 25 FAQ macros; repeat tickets down 30%.</li></ul><h3>Skills</h3><p>Zendesk · CRM · Excel (pivot tables, VLOOKUP) · omnichannel support · retention · intermediate English</p>`}},
+bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>MARIANA COSTA ALMEIDA</h2>
+<p>Brazilian, single, 29 years old <span class="callout">2</span><br>CPF (Brazilian tax ID): 000.000.000-00 (example) · RG (ID card): 00.000.000-0 (example)<br>123 Rua das Flores, apt. 45 — Campinas, Brazil (fictional address)<br>marianinha.linda2015@example.com <span class="callout">3</span> · +55 19 90000-0000 (fictional)</p>
+<h3>Objective <span class="callout">4</span></h3><p>Seeking an opportunity where I can grow professionally, develop my skills, contribute to the company and achieve my personal and professional goals in a dynamic, proactive team.</p>
+<h3>Experience</h3><p><b>XYZ Commerce</b> — 2021 to present<br>Responsible for customer service, answering e-mails, answering the phone, solving problems, helping with sales, organising documents, making reports and other activities as the company needed. <span class="callout">5</span></p>
+<p><b>ABC Store</b> — 2018 to 2021<br>Customer service, checkout, restocking and organising the store.</p>
+<h3>Skills <span class="callout">6</span></h3><p>Excel <span class="dots">●●●○○</span><br>Communication <span class="dots">●●●●●</span><br>English <span class="dots">●●○○○</span></p>
+<h3>Courses <span class="callout">7</span></h3><p>Basic computing (2012) · Typing (2011) · Customer service (2019) · Intermediate Excel (2023)</p>
+<h3>Education</h3><p>High school completed (2014). Business degree — on hold.</p>`,
+good:`<h2>Mariana Costa Almeida</h2><p class="role">Customer Support Analyst</p>
+<p>Campinas, Brazil · +55 19 90000-0000 (fictional) · mariana.costa.almeida@example.com<br>linkedin.com/in/mariana-costa-example</p>
+<h3>Summary</h3><p>Customer support analyst with 7 years in retail and e-commerce. I handle ~80 customers/day across chat, e-mail and phone, with 96% CSAT and a 12-minute average first response.</p>
+<h3>Experience</h3><p><b>Customer Support Analyst — XYZ Commerce</b> · 2021–present</p><ul>
+<li>Cut average first response from 38 to 12 minutes by reorganising queues and saved replies in Zendesk.</li>
+<li>Raised CSAT from 89% to 96% in 6 months; I resolve 92% of cases without escalation.</li>
+<li>Built 25 saved replies for frequent questions, cutting repeat tickets by 30%.</li></ul>
+<p><b>Sales Assistant / Cashier — ABC Store</b> · 2018–2021</p><ul><li>Served 60+ customers/day and closed the till with no discrepancies on 98% of days.</li></ul>
+<h3>Skills</h3><p>Zendesk · CRM · Excel (pivot tables, VLOOKUP) · multichannel support · retention · intermediate English (reading and chat)</p>
+<h3>Education and courses</h3><p>Intermediate Excel (2023) · Customer service (2019) · High school completed</p>`}},
 man:{name:'Rafael Santos Oliveira',
 pt:{role:'Auxiliar de Logística / Estoquista',city:'Guarulhos/SP',
 bad:`<div class="photo">FOTO<span class="callout">1</span></div><h2>RAFAEL SANTOS OLIVEIRA</h2>
@@ -109,8 +125,24 @@ good:`<h2>Rafael Santos Oliveira</h2><p class="role">Auxiliar de Logística / Es
 <h3>Habilidades</h3><p>Picking e conferência · WMS · coletor de dados/código de barras · inventário · NR-11 · expedição</p>
 <h3>Formação e cursos</h3><p>NR-11 Operador de Empilhadeira (2022) · Ensino médio completo</p>`},
 en:{role:'Logistics / Warehouse Assistant',city:'Guarulhos, Brazil',
-bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>RAFAEL SANTOS OLIVEIRA</h2><p>Brazilian, married, 34 <span class="callout">2</span><br>CPF/RG and full home address (fictional)<br>rafaelzao_futebol10@example.com <span class="callout">3</span></p><h3>Objective <span class="callout">4</span></h3><p>Seeking re-entry into the job market at a solid company… (generic)</p><h3>Experience</h3><p><b>Sul Distributor</b> — 2020–present<br>Order picking, checking, loading and general warehouse help. <span class="callout">5</span></p><h3>Skills <span class="callout">6</span></h3><p>Forklift <span class="dots">●●●●○</span> · Organisation <span class="dots">●●●●●</span></p><h3>Courses <span class="callout">7</span></h3><p>NR-11 Forklift (2022) · Computing (2010)</p>`,
-good:`<h2>Rafael Santos Oliveira</h2><p class="role">Logistics / Warehouse Assistant</p><p>Guarulhos, Brazil · rafael.santos.oliveira@example.com</p><h3>Summary</h3><p>9 years in distribution/retail, 120+ orders/day, 99.2% picking accuracy, NR-11 forklift, WMS.</p><h3>Experience</h3><p><b>Logistics Assistant — Sul Distributor</b> · 2020–present</p><ul><li>Picked/checked 120+ orders/day at 99.2% accuracy.</li><li>Re-slotted 3 aisles; picking time down 18%.</li><li>Zero safety incidents in 4 years.</li></ul><h3>Skills</h3><p>Picking · WMS · barcode scanners · inventory · NR-11 · dispatch</p>`}}
+bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>RAFAEL SANTOS OLIVEIRA</h2>
+<p>Brazilian, married, 34 years old <span class="callout">2</span><br>CPF (Brazilian tax ID): 000.000.000-00 (example) · RG (ID card): 00.000.000-0 (example)<br>999 Av. Central — Guarulhos, Brazil (fictional address)<br>rafaelzao_futebol10@example.com <span class="callout">3</span> · +55 11 90000-0000 (fictional)</p>
+<h3>Objective <span class="callout">4</span></h3><p>Seeking re-entry into the job market at a solid company where I can apply my knowledge and grow together with the company.</p>
+<h3>Experience</h3><p><b>Sul Distributor</b> — 2020 to present<br>Order picking, checking, loading, organising stock and general warehouse help whenever needed. <span class="callout">5</span></p>
+<p><b>Bom Preço Market</b> — 2016 to 2020<br>Shelf stocker, helped in the stockroom and with customer service.</p>
+<h3>Skills <span class="callout">6</span></h3><p>Forklift <span class="dots">●●●●○</span><br>Organisation <span class="dots">●●●●●</span><br>Computers <span class="dots">●●○○○</span></p>
+<h3>Courses <span class="callout">7</span></h3><p>NR-11 Forklift Operator (2022) · Computing (2010) · First aid (2015)</p>
+<h3>Education</h3><p>High school completed (2009).</p>`,
+good:`<h2>Rafael Santos Oliveira</h2><p class="role">Logistics / Warehouse Assistant</p>
+<p>Guarulhos, Brazil · +55 11 90000-0000 (fictional) · rafael.santos.oliveira@example.com<br>linkedin.com/in/rafael-santos-example</p>
+<h3>Summary</h3><p>Logistics assistant with 9 years in distribution centres and retail. I pick 120+ orders/day at 99.2% accuracy. Current NR-11 forklift licence, WMS and handheld scanners.</p>
+<h3>Experience</h3><p><b>Logistics Assistant — Sul Distributor</b> · 2020–present</p><ul>
+<li>Picked and checked 120+ orders/day while keeping 99.2% picking accuracy.</li>
+<li>Re-slotted 3 aisles and cut picking time by 18%.</li>
+<li>Operated a forklift (NR-11) with zero safety incidents in 4 years.</li></ul>
+<p><b>Shelf Stocker / Stockroom Assistant — Bom Preço Market</b> · 2016–2020</p><ul><li>Reduced shelf gaps with weekly cycle counts of 200 SKUs.</li></ul>
+<h3>Skills</h3><p>Picking and checking · WMS · handheld scanners/barcodes · inventory · NR-11 · dispatch</p>
+<h3>Education and courses</h3><p>NR-11 Forklift Operator (2022) · High school completed</p>`}}
 };
 const ANN={
 pt:[
@@ -125,16 +157,16 @@ pt:[
 ['9 · Tamanho e formatação','2–3 páginas com textão, caixa alta e espaçamento irregular cansam em 6 segundos de triagem.','1 página, títulos claros, bullets curtos, leitura em segundos.'],
 ['10 · Contato e LinkedIn','Sem LinkedIn e com contato bagunçado, o recrutador não te acha.','Telefone, e-mail profissional e LinkedIn numa linha limpa.']],
 en:[
-['1 · Photo','Takes space, can bias screening, ATS often ignores images.','Removed unless the job asks for one.'],
-['2 · ID numbers, marital status, full address','Sensitive data, no screening value, fraud/bias risk.','City only; documents at hiring stage.'],
-['3 · Unprofessional e-mail','Nicknames look careless.','Clean firstname.lastname@.'],
-['4 · Generic objective','Fits every job, says nothing.','Target title + 2-line proof summary.'],
-['5 · Tasks without results','Everyone lists tasks; recruiters scan for impact.','Action verb + number + result.'],
-['6 · Skill dots','●●●○○ means nothing and ATS cannot read it.','Skills as text with real tools/level.'],
-['7 · Old/irrelevant courses','2011 typing course wastes space.','Only recent, job-relevant training.'],
-['8 · Job keywords (ATS)','Filters look for Zendesk, CSAT, WMS, picking, NR-11.','Mirror real job terms, never invent experience.'],
-['9 · Length & formatting','2–3 dense pages lose the 6-second scan.','One page, clear headings, short bullets.'],
-['10 · Contact & LinkedIn','Hard to reach = easy to skip.','Phone, professional e-mail, LinkedIn in one line.']]};
+['1 · Photo','A large photo steals space, can invite bias, and many ATS systems cannot read images at all.','Removed. A photo only stays if the job asks for one — and then a simple professional headshot.'],
+['2 · CPF/RG, marital status, full address','Sensitive Brazilian ID numbers and personal details have no screening value: fraud and bias risk, zero help for the role.','City and state only. Documents belong to the hiring stage, after an offer.'],
+['3 · Unprofessional e-mail','A nickname or birth year looks careless before the first conversation.','Clean firstname.lastname@, easy to type and to say on the phone.'],
+['4 · Generic objective','“Grow with the company” fits every job — so it says nothing about this one.','Target job title plus a 2-line summary with years, field and proof.'],
+['5 · Tasks without results','Everyone lists tasks; recruiters scan for impact. No action verbs and no numbers means you blend in.','Action verb + number + result: “cut first response from 38 to 12 min”, “99.2% accuracy”.'],
+['6 · Skill dots','●●●○○ means nothing: 3 out of 5 compared with what? ATS cannot read dots either.','Skills as text, with the real tool and level: “Excel (pivot tables, VLOOKUP)”.'],
+['7 · Old or irrelevant courses','A 2011 typing course wastes space and dates the CV.','Only recent training linked to the target job. The rest goes.'],
+['8 · Job keywords (ATS)','Systems filter on the exact terms in the posting: Zendesk, CSAT, WMS, picking, NR-11. Without them, a human never sees you.','Mirror the real terms from the posting — without inventing experience.'],
+['9 · Length and formatting','2–3 dense pages, all caps and uneven spacing fail the 6-second recruiter scan.','One page, clear headings, short bullets, readable in seconds.'],
+['10 · Contact and LinkedIn','No LinkedIn and messy contact details make you hard to reach — and easy to skip.','Phone, professional e-mail and LinkedIn in one clean line.']]};
 function render(){
  const d=D[person][lang];
  document.documentElement.lang=lang=='pt'?'pt-BR':'en';
@@ -154,8 +186,12 @@ function render(){
  document.getElementById('scoreGoodLabel').textContent=lang=='pt'?'Depois · leitura do recrutador':'After · recruiter read';
  document.getElementById('scoreBad').textContent=lang=='pt'?'Difícil de escanear, sem resultados, dados que não deviam estar ali.':'Hard to scan, no results, data that should not be there.';
  document.getElementById('scoreGood').textContent=lang=='pt'?'1 página, vaga clara, números e palavras-chave.':'1 page, clear target role, numbers and keywords.';
+ document.getElementById('eyebrow').textContent=lang=='pt'?'TAVS Services · Exemplo prático':'TAVS Services · Practical example';
+ document.getElementById('p-woman').textContent=lang=='pt'?'Mariana · Atendimento':'Mariana · Customer Support';
+ document.getElementById('p-man').textContent=lang=='pt'?'Rafael · Logística':'Rafael · Logistics';
+ document.querySelector('meta[name=description]').content=lang=='pt'?'Exemplo fictício detalhado: o que estava errado num currículo comum e como corrigir.':'Detailed fictional example: what was wrong in a common CV and how to fix it.';
  document.title=lang=='pt'?'Currículo Ideal — Antes e Depois | TAVS Services':'Ideal CV — Before & After | TAVS Services';
- if(lang=='en'){title.innerHTML='Same experience.<br><em>A CV that is easier to hire.</em>';subtitle.textContent='Item by item: what was wrong in a common Brazilian CV — and exactly how we fixed it. Two fictional people, real problems.';fictional.textContent='⚠ 100% fictional people and data — example';annTitle.textContent='What was wrong — and how we fixed it';tableTitle.textContent='Before → After, in detail';ctaTitle.textContent='Want your CV like this?';ctaText.innerHTML='Ideal CV from <b>R$50 via Pix</b> (Brazil), starting after payment is confirmed. DM me the job you want.';printbtn.textContent='Print the good one';scoreNote.textContent='Illustrative readability score — not an ATS score or interview guarantee.'}
+ if(lang=='en'){title.innerHTML='Same experience.<br><em>A CV that is easier to hire.</em>';subtitle.textContent='Item by item: what was wrong in a common Brazilian CV — and exactly how we fixed it. Two fictional people, real problems.';fictional.textContent='⚠ 100% fictional people and data — example';annTitle.textContent='What was wrong — and how we fixed it';tableTitle.textContent='Before → After, in detail';ctaTitle.textContent='Want your CV like this?';ctaText.innerHTML='Ideal CV from <b>$15 USD</b> (R$50 via Pix in Brazil), starting after payment is confirmed. DM me the job you want.';printbtn.textContent='Print the good one';scoreNote.textContent='Illustrative readability score — not an ATS score or interview guarantee.'}
  else{title.innerHTML='Mesma experiência.<br><em>Currículo mais fácil de contratar.</em>';subtitle.textContent='Veja, item por item, o que estava errado num currículo comum — e exatamente como corrigimos. Duas pessoas fictícias, problemas reais.';fictional.textContent='⚠ Pessoas e dados 100% fictícios — exemplo';annTitle.textContent='O que estava errado — e como corrigimos';tableTitle.textContent='Antes → Depois, em detalhe';ctaTitle.textContent='Quer o seu currículo assim?';ctaText.innerHTML='Currículo ideal a partir de <b>R$50 no Pix</b>, começando após a confirmação do pagamento. Me chama com a vaga que você quer.';printbtn.textContent='Imprimir o bom';scoreNote.textContent='Pontuação ilustrativa da experiência de leitura — não é nota de ATS nem garantia de entrevista.'}
 }
 function setPerson(p){person=p;render()}function setMode(m){mode=m;render()}function setLang(l){lang=l;render()}
