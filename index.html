@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Currículo Ideal — Antes e Depois | TAVS Services</title>
+<meta name="description" content="Exemplo fictício detalhado: o que estava errado num currículo comum e como corrigir.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#f7efe3;color:#14213d}
+header{background:#101d38;color:#fff8ec;padding:34px 20px 26px;border-bottom:6px solid #ff6b57}
+.wrap{max-width:1120px;margin:auto}.eyebrow{font:700 12px Arial;letter-spacing:.18em;color:#ffb4a6;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:.95;margin:10px 0}h1 em{color:#ff6b57}
+.sub{font:18px/1.5 Arial;max-width:760px}.badge{display:inline-block;background:#ff6b57;color:white;font:700 13px Arial;padding:7px 12px;border-radius:999px}
+.controls{position:sticky;top:0;z-index:5;background:#fff8ec;border-bottom:1px solid #e5d5bd;padding:12px 16px}
+.controls .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font:700 15px Arial;border:2px solid #14213d;background:white;color:#14213d;border-radius:999px;padding:9px 16px;cursor:pointer}
+button.on{background:#14213d;color:white}button.coral{background:#ff6b57;border-color:#ff6b57;color:white}
+main{padding:26px 16px 50px}.score{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.score div{border-radius:18px;padding:18px;font-family:Arial}.badscore{background:#ffe1db}.goodscore{background:#dff3e4}
+.score b{font-size:42px;display:block}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.cv{background:white;border-radius:8px;box-shadow:0 14px 35px #0002;padding:30px;position:relative;font-family:Arial;font-size:14px;line-height:1.45}
+.cv h2{margin:0;font-size:27px}.cv h3{margin:20px 0 7px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.tag{position:absolute;top:-13px;left:18px;font:800 12px Arial;letter-spacing:.1em;padding:6px 11px;border-radius:999px;color:white}
+.bad .tag{background:#c93b2a}.good .tag{background:#16834a}.good{border-top:7px solid #16834a}.bad{border-top:7px solid #c93b2a}
+.photo{width:92px;height:112px;background:#d9d9d9;border:2px dashed #888;display:grid;place-items:center;text-align:center;color:#555;float:right;margin:0 0 10px 14px;font-size:12px}
+.callout{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#ff6b57;color:white;font:800 11px Arial;vertical-align:2px;margin-left:4px}
+.dots{color:#ff6b57;letter-spacing:2px}.muted{color:#666}.role{color:#ff5a45;font-weight:800;font-size:17px}
+ul{padding-left:19px;margin:6px 0}li{margin:4px 0}.fix{color:#116b3c;font-weight:700}
+details{background:white;border:1px solid #e0cfb2;border-radius:14px;padding:15px 18px;margin:10px 0;font-family:Arial}
+summary{font-weight:800;cursor:pointer;font-size:16px}details p{line-height:1.55}
+table{width:100%;border-collapse:collapse;background:white;font-family:Arial;font-size:14px}
+th,td{border:1px solid #e0cfb2;padding:11px;text-align:left;vertical-align:top}th{background:#14213d;color:white}
+.cta{background:#101d38;color:#fff8ec;border-radius:24px;padding:32px;margin-top:34px;text-align:center}
+.cta h2{font-size:clamp(28px,5vw,44px);margin:8px}.cta p{font:17px/1.5 Arial}.cta a{display:inline-block;background:#ff6b57;color:white;text-decoration:none;font:800 17px Arial;padding:14px 24px;border-radius:999px}
+.note{font:13px Arial;color:#665}.hide{display:none!important}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.score{grid-template-columns:1fr 1fr}.cv{padding:24px 19px}table{font-size:12.5px}th,td{padding:8px}}
+@media print{header,.controls,.annotations,.cta,.score{display:none}.grid{display:block}.bad{display:none}.cv{box-shadow:none}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">TAVS Services · Exemplo prático</div>
+<h1 id="title">Mesma experiência.<br><em>Currículo mais fácil de contratar.</em></h1>
+<p class="sub" id="subtitle">Veja, item por item, o que estava errado num currículo comum — e exatamente como corrigimos. Duas pessoas fictícias, problemas reais.</p>
+<span class="badge" id="fictional">⚠ Pessoas e dados 100% fictícios — exemplo</span></div></header>
+
+<div class="controls"><div class="wrap">
+<button id="p-woman" class="on" onclick="setPerson('woman')">Mariana · Atendimento</button>
+<button id="p-man" onclick="setPerson('man')">Rafael · Logística</button>
+<button id="m-compare" class="on" onclick="setMode('compare')">Comparar</button>
+<button id="m-before" onclick="setMode('before')">Antes</button>
+<button id="m-after" onclick="setMode('after')">Depois</button>
+<button onclick="setLang(lang=='pt'?'en':'pt')" id="langbtn">EN</button>
+<button class="coral" onclick="window.print()" id="printbtn">Imprimir o bom</button>
+</div></div>
+
+<main class="wrap">
+<section class="score"><div class="badscore"><span id="scoreBadLabel">Antes · leitura do recrutador</span><b>4/10</b><span id="scoreBad">Difícil de escanear, sem resultados, dados que não deviam estar ali.</span></div>
+<div class="goodscore"><span id="scoreGoodLabel">Depois · leitura do recrutador</span><b>9/10</b><span id="scoreGood">1 página, vaga clara, números e palavras-chave.</span></div></section>
+<p class="note" id="scoreNote">Pontuação ilustrativa da experiência de leitura — não é nota de ATS nem garantia de entrevista.</p>
+
+<section class="grid" id="cvs"></section>
+
+<section class="annotations"><h2 id="annTitle" style="font-size:36px">O que estava errado — e como corrigimos</h2><div id="ann"></div>
+<h2 id="tableTitle" style="font-size:36px">Antes → Depois, em detalhe</h2><div style="overflow-x:auto"><table id="tbl"></table></div></section>
+
+<section class="cta"><div class="eyebrow">TAVS Services</div><h2 id="ctaTitle">Quer o seu currículo assim?</h2>
+<p id="ctaText">Currículo ideal a partir de <b>R$50 no Pix</b>, começando após a confirmação do pagamento. Me chama com a vaga que você quer.</p>
+<a href="https://www.instagram.com/tavs.services/" target="_blank" rel="noopener">DM @tavs.services</a></section>
+</main>
+<script>
+let person=new URLSearchParams(location.search).get('person')=='man'?'man':'woman',mode='compare',lang=new URLSearchParams(location.search).get('lang')=='en'?'en':'pt';
+const D={
+woman:{name:'Mariana Costa Almeida',
+pt:{role:'Analista de Atendimento ao Cliente',city:'Campinas/SP',
+bad:`<div class="photo">FOTO<span class="callout">1</span></div><h2>MARIANA COSTA ALMEIDA</h2>
+<p>Brasileira, solteira, 29 anos <span class="callout">2</span><br>CPF: 000.000.000-00 (exemplo) · RG: 00.000.000-0 (exemplo)<br>Rua das Flores, 123, apto 45 — Campinas/SP (endereço fictício)<br>marianinha.linda2015@exemplo.com <span class="callout">3</span> · (19) 90000-0000 (fictício)</p>
+<h3>Objetivo <span class="callout">4</span></h3><p>Busco uma oportunidade onde eu possa crescer profissionalmente, desenvolver minhas habilidades, contribuir com a empresa e alcançar meus objetivos pessoais e profissionais em uma equipe dinâmica e proativa.</p>
+<h3>Experiência</h3><p><b>Empresa XYZ Comércio</b> — 2021 até hoje<br>Responsável pelo atendimento aos clientes, responder e-mails, atender telefone, resolver problemas, ajudar nas vendas, organizar documentos, fazer relatórios e outras atividades conforme a necessidade da empresa. <span class="callout">5</span></p>
+<p><b>Loja ABC</b> — 2018 a 2021<br>Atendimento ao público, caixa, reposição e organização da loja.</p>
+<h3>Habilidades <span class="callout">6</span></h3><p>Excel <span class="dots">●●●○○</span><br>Comunicação <span class="dots">●●●●●</span><br>Inglês <span class="dots">●●○○○</span></p>
+<h3>Cursos <span class="callout">7</span></h3><p>Informática básica (2012) · Digitação (2011) · Atendimento ao cliente (2019) · Excel intermediário (2023)</p>
+<h3>Formação</h3><p>Ensino médio completo (2014). Faculdade de Administração — trancada.</p>`,
+good:`<h2>Mariana Costa Almeida</h2><p class="role">Analista de Atendimento ao Cliente</p>
+<p>Campinas/SP · (19) 90000-0000 (fictício) · mariana.costa.almeida@exemplo.com<br>linkedin.com/in/mariana-costa-exemplo</p>
+<h3>Resumo</h3><p>Analista de atendimento com 7 anos em varejo e e-commerce. Atendo ~80 clientes/dia por chat, e-mail e telefone, com CSAT de 96% e primeira resposta média de 12 min.</p>
+<h3>Experiência</h3><p><b>Analista de Atendimento — XYZ Comércio</b> · 2021–atual</p><ul>
+<li>Reduzi o tempo médio de primeira resposta de 38 para 12 min reorganizando filas e respostas-modelo no Zendesk.</li>
+<li>Elevei o CSAT de 89% para 96% em 6 meses; resolvo 92% dos casos sem escalar.</li>
+<li>Criei 25 macros de FAQ que cortaram chamados repetidos em 30%.</li></ul>
+<p><b>Atendente / Caixa — Loja ABC</b> · 2018–2021</p><ul><li>Atendia 60+ clientes/dia e fechava caixa sem divergências em 98% dos dias.</li></ul>
+<h3>Habilidades</h3><p>Zendesk · CRM · Excel (tabelas dinâmicas, PROCV) · atendimento omnichannel · retenção · inglês intermediário (leitura e chat)</p>
+<h3>Formação e cursos</h3><p>Excel intermediário (2023) · Atendimento ao cliente (2019) · Ensino médio completo</p>`},
+en:{role:'Customer Support Analyst',city:'Campinas, Brazil',
+bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>MARIANA COSTA ALMEIDA</h2><p>Brazilian, single, 29 <span class="callout">2</span><br>CPF/RG and full home address (fictional examples)<br>marianinha.linda2015@example.com <span class="callout">3</span></p><h3>Objective <span class="callout">4</span></h3><p>Seeking an opportunity to grow professionally and contribute to a dynamic, proactive team… (generic text)</p><h3>Experience</h3><p><b>XYZ Commerce</b> — 2021–present<br>Responsible for customer service, e-mails, phone, solving problems and other tasks as needed. <span class="callout">5</span></p><h3>Skills <span class="callout">6</span></h3><p>Excel <span class="dots">●●●○○</span> · Communication <span class="dots">●●●●●</span></p><h3>Courses <span class="callout">7</span></h3><p>Basic computing (2012) · Typing (2011) · Customer service (2019)</p>`,
+good:`<h2>Mariana Costa Almeida</h2><p class="role">Customer Support Analyst</p><p>Campinas, Brazil · mariana.costa.almeida@example.com · linkedin.com/in/mariana-costa-exemplo</p><h3>Summary</h3><p>Support analyst with 7 years in retail/e-commerce, ~80 customers/day, 96% CSAT, 12-min first response.</p><h3>Experience</h3><p><b>Support Analyst — XYZ Commerce</b> · 2021–present</p><ul><li>Cut first response 38→12 min with Zendesk queues/macros.</li><li>Raised CSAT 89%→96%; resolve 92% without escalation.</li><li>Built 25 FAQ macros; repeat tickets down 30%.</li></ul><h3>Skills</h3><p>Zendesk · CRM · Excel (pivot tables, VLOOKUP) · omnichannel support · retention · intermediate English</p>`}},
+man:{name:'Rafael Santos Oliveira',
+pt:{role:'Auxiliar de Logística / Estoquista',city:'Guarulhos/SP',
+bad:`<div class="photo">FOTO<span class="callout">1</span></div><h2>RAFAEL SANTOS OLIVEIRA</h2>
+<p>Brasileiro, casado, 34 anos <span class="callout">2</span><br>CPF: 000.000.000-00 (exemplo) · RG: 00.000.000-0 (exemplo)<br>Av. Central, 999 — Guarulhos/SP (endereço fictício)<br>rafaelzao_futebol10@exemplo.com <span class="callout">3</span> · (11) 90000-0000 (fictício)</p>
+<h3>Objetivo <span class="callout">4</span></h3><p>Procuro recolocação no mercado de trabalho em empresa sólida onde possa aplicar meus conhecimentos e crescer junto com a empresa.</p>
+<h3>Experiência</h3><p><b>Distribuidora Sul</b> — 2020 até hoje<br>Separação de pedidos, conferência, carregamento, organização do estoque e ajuda geral no galpão quando precisava. <span class="callout">5</span></p>
+<p><b>Mercado Bom Preço</b> — 2016 a 2020<br>Repositor, ajudava no depósito e no atendimento.</p>
+<h3>Habilidades <span class="callout">6</span></h3><p>Empilhadeira <span class="dots">●●●●○</span><br>Organização <span class="dots">●●●●●</span><br>Computador <span class="dots">●●○○○</span></p>
+<h3>Cursos <span class="callout">7</span></h3><p>NR-11 Operador de Empilhadeira (2022) · Informática (2010) · Primeiros socorros (2015)</p>
+<h3>Formação</h3><p>Ensino médio completo (2009).</p>`,
+good:`<h2>Rafael Santos Oliveira</h2><p class="role">Auxiliar de Logística / Estoquista</p>
+<p>Guarulhos/SP · (11) 90000-0000 (fictício) · rafael.santos.oliveira@exemplo.com<br>linkedin.com/in/rafael-santos-exemplo</p>
+<h3>Resumo</h3><p>Auxiliar de logística com 9 anos em centro de distribuição e varejo. Separo 120+ pedidos/dia com 99,2% de acuracidade. NR-11 vigente, WMS e coletor de dados.</p>
+<h3>Experiência</h3><p><b>Auxiliar de Logística — Distribuidora Sul</b> · 2020–atual</p><ul>
+<li>Separei e conferi 120+ pedidos/dia mantendo 99,2% de acuracidade no picking.</li>
+<li>Reorganizei endereçamento de 3 corredores e reduzi tempo de separação em 18%.</li>
+<li>Operei empilhadeira (NR-11) sem ocorrências de segurança em 4 anos.</li></ul>
+<p><b>Repositor / Estoquista — Mercado Bom Preço</b> · 2016–2020</p><ul><li>Reduzi rupturas de gôndola com contagem cíclica semanal de 200 SKUs.</li></ul>
+<h3>Habilidades</h3><p>Picking e conferência · WMS · coletor de dados/código de barras · inventário · NR-11 · expedição</p>
+<h3>Formação e cursos</h3><p>NR-11 Operador de Empilhadeira (2022) · Ensino médio completo</p>`},
+en:{role:'Logistics / Warehouse Assistant',city:'Guarulhos, Brazil',
+bad:`<div class="photo">PHOTO<span class="callout">1</span></div><h2>RAFAEL SANTOS OLIVEIRA</h2><p>Brazilian, married, 34 <span class="callout">2</span><br>CPF/RG and full home address (fictional)<br>rafaelzao_futebol10@example.com <span class="callout">3</span></p><h3>Objective <span class="callout">4</span></h3><p>Seeking re-entry into the job market at a solid company… (generic)</p><h3>Experience</h3><p><b>Sul Distributor</b> — 2020–present<br>Order picking, checking, loading and general warehouse help. <span class="callout">5</span></p><h3>Skills <span class="callout">6</span></h3><p>Forklift <span class="dots">●●●●○</span> · Organisation <span class="dots">●●●●●</span></p><h3>Courses <span class="callout">7</span></h3><p>NR-11 Forklift (2022) · Computing (2010)</p>`,
+good:`<h2>Rafael Santos Oliveira</h2><p class="role">Logistics / Warehouse Assistant</p><p>Guarulhos, Brazil · rafael.santos.oliveira@example.com</p><h3>Summary</h3><p>9 years in distribution/retail, 120+ orders/day, 99.2% picking accuracy, NR-11 forklift, WMS.</p><h3>Experience</h3><p><b>Logistics Assistant — Sul Distributor</b> · 2020–present</p><ul><li>Picked/checked 120+ orders/day at 99.2% accuracy.</li><li>Re-slotted 3 aisles; picking time down 18%.</li><li>Zero safety incidents in 4 years.</li></ul><h3>Skills</h3><p>Picking · WMS · barcode scanners · inventory · NR-11 · dispatch</p>`}}
+};
+const ANN={
+pt:[
+['1 · Foto','Foto grande rouba espaço, pode gerar viés e muitos ATS não leem imagem.','Retiramos. Só fica foto se a vaga pedir — e aí, foto profissional simples.'],
+['2 · CPF, RG, estado civil, endereço completo','Dados sensíveis sem uso na triagem: risco de fraude e preconceito, zero ajuda para a vaga.','Fica só cidade/UF. Documento só depois, no processo de admissão.'],
+['3 · E-mail pouco profissional','Apelido/ano passa imagem descuidada antes da primeira conversa.','nome.sobrenome@, limpo e fácil de digitar.'],
+['4 · Objetivo genérico','“Crescer com a empresa” serve para qualquer vaga — logo, não diz nada.','Título da vaga + resumo de 2 linhas com anos, área e prova.'],
+['5 · Tarefas sem resultados','Lista de tarefas todo mundo tem; recrutador procura impacto. Sem verbos de ação nem números, você some no meio.','Verbo + número + resultado: “reduzi de 38 para 12 min”, “99,2% de acuracidade”.'],
+['6 · Bolinhas de habilidade','●●●○○ não significa nada: 3 de 5 comparado a quê? ATS também não lê.','Habilidades em texto, com ferramenta e nível real: “Excel (tabelas dinâmicas, PROCV)”.'],
+['7 · Cursos antigos/irrelevantes','Digitação de 2011 ocupa espaço e envelhece o currículo.','Só cursos recentes e ligados à vaga. O resto sai.'],
+['8 · Palavras-chave da vaga (ATS)','Sistemas filtram por termos da vaga: Zendesk, CSAT, WMS, picking, NR-11. Sem eles, nem chega ao humano.','Espelhamos os termos reais da vaga — sem inventar experiência.'],
+['9 · Tamanho e formatação','2–3 páginas com textão, caixa alta e espaçamento irregular cansam em 6 segundos de triagem.','1 página, títulos claros, bullets curtos, leitura em segundos.'],
+['10 · Contato e LinkedIn','Sem LinkedIn e com contato bagunçado, o recrutador não te acha.','Telefone, e-mail profissional e LinkedIn numa linha limpa.']],
+en:[
+['1 · Photo','Takes space, can bias screening, ATS often ignores images.','Removed unless the job asks for one.'],
+['2 · ID numbers, marital status, full address','Sensitive data, no screening value, fraud/bias risk.','City only; documents at hiring stage.'],
+['3 · Unprofessional e-mail','Nicknames look careless.','Clean firstname.lastname@.'],
+['4 · Generic objective','Fits every job, says nothing.','Target title + 2-line proof summary.'],
+['5 · Tasks without results','Everyone lists tasks; recruiters scan for impact.','Action verb + number + result.'],
+['6 · Skill dots','●●●○○ means nothing and ATS cannot read it.','Skills as text with real tools/level.'],
+['7 · Old/irrelevant courses','2011 typing course wastes space.','Only recent, job-relevant training.'],
+['8 · Job keywords (ATS)','Filters look for Zendesk, CSAT, WMS, picking, NR-11.','Mirror real job terms, never invent experience.'],
+['9 · Length & formatting','2–3 dense pages lose the 6-second scan.','One page, clear headings, short bullets.'],
+['10 · Contact & LinkedIn','Hard to reach = easy to skip.','Phone, professional e-mail, LinkedIn in one line.']]};
+function render(){
+ const d=D[person][lang];
+ document.documentElement.lang=lang=='pt'?'pt-BR':'en';
+ document.getElementById('cvs').innerHTML=
+ `<article class="cv bad ${mode=='after'?'hide':''}"><span class="tag">${lang=='pt'?'ANTES · COMUM':'BEFORE · COMMON'}</span>${d.bad}</article>
+  <article class="cv good ${mode=='before'?'hide':''}"><span class="tag">${lang=='pt'?'DEPOIS · IDEAL':'AFTER · IDEAL'}</span>${d.good}</article>`;
+ document.getElementById('ann').innerHTML=ANN[lang].map((a,i)=>`<details ${i<3?'open':''}><summary>${a[0]}</summary><p><b>${lang=='pt'?'Por que atrapalha:':'Why it hurts:'}</b> ${a[1]}</p><p class="fix">${lang=='pt'?'Como corrigimos:':'Fix applied:'} ${a[2]}</p></details>`).join('');
+ document.getElementById('tbl').innerHTML=`<tr><th>${lang=='pt'?'Problema comum':'Common problem'}</th><th>${lang=='pt'?'Por que atrapalha':'Why it hurts'}</th><th>${lang=='pt'?'Como corrigimos':'How we fixed it'}</th></tr>`+
+ ANN[lang].map(a=>`<tr><td><b>${a[0]}</b></td><td>${a[1]}</td><td>${a[2]}</td></tr>`).join('');
+ ['woman','man'].forEach(p=>document.getElementById('p-'+p).classList.toggle('on',p==person));
+ ['compare','before','after'].forEach(m=>document.getElementById('m-'+m).classList.toggle('on',m==mode));
+ document.getElementById('langbtn').textContent=lang=='pt'?'EN':'PT';
+ if(lang=='en'){title.innerHTML='Same experience.<br><em>A CV that is easier to hire.</em>';subtitle.textContent='Item by item: what was wrong in a common Brazilian CV — and exactly how we fixed it. Two fictional people, real problems.';fictional.textContent='⚠ 100% fictional people and data — example';annTitle.textContent='What was wrong — and how we fixed it';tableTitle.textContent='Before → After, in detail';ctaTitle.textContent='Want your CV like this?';ctaText.innerHTML='Ideal CV from <b>R$50 via Pix</b> (Brazil), starting after payment is confirmed. DM me the job you want.';printbtn.textContent='Print the good one';scoreNote.textContent='Illustrative readability score — not an ATS score or interview guarantee.'}
+ else{title.innerHTML='Mesma experiência.<br><em>Currículo mais fácil de contratar.</em>';subtitle.textContent='Veja, item por item, o que estava errado num currículo comum — e exatamente como corrigimos. Duas pessoas fictícias, problemas reais.';fictional.textContent='⚠ Pessoas e dados 100% fictícios — exemplo';annTitle.textContent='O que estava errado — e como corrigimos';tableTitle.textContent='Antes → Depois, em detalhe';ctaTitle.textContent='Quer o seu currículo assim?';ctaText.innerHTML='Currículo ideal a partir de <b>R$50 no Pix</b>, começando após a confirmação do pagamento. Me chama com a vaga que você quer.';printbtn.textContent='Imprimir o bom';scoreNote.textContent='Pontuação ilustrativa da experiência de leitura — não é nota de ATS nem garantia de entrevista.'}
+}
+function setPerson(p){person=p;render()}function setMode(m){mode=m;render()}function setLang(l){lang=l;render()}
+render();
+</script></body></html>
